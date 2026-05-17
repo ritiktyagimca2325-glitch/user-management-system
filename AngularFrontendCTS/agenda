@@ -1,0 +1,34 @@
+1. Lazy loading. *** Major topics for project and interview.
+   sol:-
+       1. Every module will have separte routing file.
+       2. Like in this POC , We have 2 Module (auth and prod) , and by default it is app.route.ts
+       3. defining al the routes in single file called app.route.ts is known as eagger loading unnecessaril y all the js file of my application
+2. Rxjs operators.
+    a. throwerror
+    b. catcherror
+    c. map.
+    d. pipe *****
+    e. switchmap.
+    f. filter.
+    --> when to fit /apply rxjs operator this will give you amber.
+
+    ac ...as....acontr(hhtps:localhost)
+    ac.html
+
+3. reg.
+4. login
+5. Prod Mod
+6. Service layer
+7. Guard
+8. DI
+9. Form prog
+10. ng if
+11. routing.
+12. navigation
+13.
+
+Backend Corewebapi
+
+1. 
+
+https://copilot.microsoft.com/shares/zBmLMG1yEutucZtHrDwYF

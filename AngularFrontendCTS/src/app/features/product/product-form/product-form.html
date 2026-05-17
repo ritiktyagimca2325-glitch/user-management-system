@@ -1,0 +1,77 @@
+<div class="container mt-5">
+
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <!-- Card -->
+      <div class="card shadow border-0">
+        <div class="card-body p-4">
+
+          <!-- Title -->
+          <h3 class="text-center fw-bold mb-4">
+            {{ isEditMode ? 'Edit Product' : 'Add Product' }}
+          </h3>
+
+          <!-- Form -->
+          <form [formGroup]="productForm" (ngSubmit)="onSubmit()">
+
+            <!-- Product Name -->
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Product Name</label>
+              <input
+                type="text"
+                class="form-control"
+                formControlName="name"
+                placeholder="Enter product name"
+                [ngClass]="{'is-invalid': productForm.get('name')?.invalid && productForm.get('name')?.touched}"
+              />
+
+              <div class="invalid-feedback">
+                Product name is required
+              </div>
+            </div>
+
+            <!-- Price -->
+            <div class="mb-3">
+              <label class="form-label fw-semibold">Price</label>
+              <input
+                type="number"
+                class="form-control"
+                formControlName="price"
+                placeholder="Enter price"
+                [ngClass]="{'is-invalid': productForm.get('price')?.invalid && productForm.get('price')?.touched}"
+              />
+
+              <div class="invalid-feedback">
+                Valid price is required
+              </div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="d-flex justify-content-between mt-4">
+
+              <button
+                class="btn btn-primary px-4"
+                type="submit"
+                [disabled]="productForm.invalid">
+                {{ isEditMode ? 'Update' : 'Add' }}
+              </button>
+
+              <button
+                class="btn btn-outline-secondary px-4"
+                type="button"
+                (click)="resetForm()">
+                Reset
+              </button>
+
+            </div>
+
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</div>

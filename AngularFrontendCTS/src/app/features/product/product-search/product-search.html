@@ -1,0 +1,68 @@
+<div class="container mt-5">
+
+  <!-- Title -->
+  <div class="text-center mb-4">
+    <h3 class="fw-bold">Search Product</h3>
+    <p class="text-muted">Find product by ID</p>
+  </div>
+
+  <!-- Search Box -->
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="input-group shadow-sm">
+        <input
+          type="number"
+          class="form-control"
+          placeholder="Enter Product ID"
+          [(ngModel)]="id"
+        />
+
+        <button class="btn btn-primary px-4" (click)="search()">
+          Search
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Result Card -->
+  <div class="row justify-content-center mt-4" *ngIf="product">
+    <div class="col-md-6">
+      <div class="card shadow border-0">
+        <div class="card-body">
+
+          <h5 class="card-title fw-bold mb-3 text-primary">
+            Product Details
+          </h5>
+
+          <p class="mb-2">
+            <strong>ID:</strong> {{product.id}}
+          </p>
+
+          <p class="mb-2">
+            <strong>Name:</strong> {{product.name}}
+          </p>
+
+          <p class="mb-2">
+            <strong>Price:</strong>
+            <span class="badge bg-success fs-6">
+              Rs {{product.price}}
+            </span>
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- No Result -->
+  <div class="row justify-content-center mt-3" *ngIf="!product && id">
+    <div class="col-md-6 text-center">
+      <div class="alert alert-danger">
+        ❌ No product found with this ID
+      </div>
+    </div>
+  </div>
+
+</div>

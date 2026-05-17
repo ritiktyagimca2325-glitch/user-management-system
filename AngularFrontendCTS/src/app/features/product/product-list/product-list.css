@@ -1,0 +1,18 @@
+/* Smooth hover lift */
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Table row hover */
+.table-hover tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* Button spacing fix for small screens */
+button {
+  min-width: 70px;
+}

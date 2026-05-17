@@ -1,0 +1,14 @@
+/* Smooth focus effect */
+input:focus {
+  box-shadow: none;
+  border-color: #0d6efd;
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}

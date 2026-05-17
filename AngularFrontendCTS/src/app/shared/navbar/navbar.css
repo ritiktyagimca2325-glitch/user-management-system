@@ -1,0 +1,9 @@
+/* Optional hover effect */
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Logo styling */
+.navbar-brand {
+  letter-spacing: 1px;
+}
